@@ -1,3 +1,4 @@
+
 import sys
 task = []
 
@@ -24,7 +25,7 @@ def view_task():
   if not task:
     print("task cannot be empty")
   else:
-   print(f"\u2713 task added: {task\\n}\n")
+   print(f"\u2713 task added: {task}\n")
 
 def delete_task():
   task_removal = input("enter the task you want to remove: ")

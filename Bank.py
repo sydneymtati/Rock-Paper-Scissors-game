@@ -1,3 +1,5 @@
+#This is a bank app
+
 def main():
   user = input("please Greet")
   answer = greetings(user)
